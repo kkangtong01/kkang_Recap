@@ -34,5 +34,5 @@
 
 ## 배경음과 글꼴
 
-- 배경음은 이 확장을 위해 만든 곡입니다. 악기 소리는 자유 이용이 허용된 녹음(VSCO 2 CE, Virtuosity Drums: CC0, jRhodes3d: 만든 음악은 CC0, Splendid Grand Piano: 퍼블릭 도메인)을 썼습니다.
+- 배경음은 이 확장을 위해 만든 곡입니다. 악기 소리는 자유 이용이 허용된 녹음(VSCO 2 CE, VCSL, Virtuosity Drums, Karoryfer Meatbass: CC0, Splendid Grand Piano: 퍼블릭 도메인)을 썼습니다.
 - 글꼴은 Pretendard입니다. SIL Open Font License 1.1 전문은 `OFL-Pretendard.txt`에 있습니다.
