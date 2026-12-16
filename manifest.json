@@ -1,10 +1,12 @@
 {
-    "display_name": "Kkang Recap",
+    "display_name": "연말결산 (Year Wrapped)",
     "loading_order": 100,
+    "requires": [],
+    "optional": [],
     "js": "index.js",
     "css": "style.css",
     "author": "",
-    "version": "1.0.0",
+    "version": "2.2.0",
     "homePage": "",
     "auto_update": false,
     "minimum_client_version": "1.13.2"
